@@ -23,6 +23,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Samia-khan02/DSA-practice/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Samia-khan02/DSA-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Samia-khan02/DSA-practice/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Samia-khan02/DSA-practice/tree/master/0088-merge-sorted-array) |
@@ -50,6 +51,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Samia-khan02/DSA-practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Samia-khan02/DSA-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Samia-khan02/DSA-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Samia-khan02/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
