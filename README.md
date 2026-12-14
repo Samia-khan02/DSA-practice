@@ -102,6 +102,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [0620-not-boring-movies](https://github.com/Samia-khan02/DSA-practice/tree/master/0620-not-boring-movies) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Samia-khan02/DSA-practice/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/Samia-khan02/DSA-practice/tree/master/1683-invalid-tweets) |
+| [1729-find-followers-count](https://github.com/Samia-khan02/DSA-practice/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Samia-khan02/DSA-practice/tree/master/1757-recyclable-and-low-fat-products) |
 ## Two Pointers
 |  |
