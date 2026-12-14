@@ -38,6 +38,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [0704-binary-search](https://github.com/Samia-khan02/DSA-practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Samia-khan02/DSA-practice/tree/master/0733-flood-fill) |
 | [0905-sort-array-by-parity](https://github.com/Samia-khan02/DSA-practice/tree/master/0905-sort-array-by-parity) |
+| [1051-height-checker](https://github.com/Samia-khan02/DSA-practice/tree/master/1051-height-checker) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Samia-khan02/DSA-practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samia-khan02/DSA-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Samia-khan02/DSA-practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -168,6 +169,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [0088-merge-sorted-array](https://github.com/Samia-khan02/DSA-practice/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Samia-khan02/DSA-practice/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/Samia-khan02/DSA-practice/tree/master/0905-sort-array-by-parity) |
+| [1051-height-checker](https://github.com/Samia-khan02/DSA-practice/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samia-khan02/DSA-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Depth-First Search
 |  |
@@ -220,4 +222,12 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Samia-khan02/DSA-practice/tree/master/0053-maximum-subarray) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Samia-khan02/DSA-practice/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Samia-khan02/DSA-practice/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
