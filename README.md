@@ -39,6 +39,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [0733-flood-fill](https://github.com/Samia-khan02/DSA-practice/tree/master/0733-flood-fill) |
 | [0905-sort-array-by-parity](https://github.com/Samia-khan02/DSA-practice/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/Samia-khan02/DSA-practice/tree/master/1051-height-checker) |
+| [1089-duplicate-zeros](https://github.com/Samia-khan02/DSA-practice/tree/master/1089-duplicate-zeros) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Samia-khan02/DSA-practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samia-khan02/DSA-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Samia-khan02/DSA-practice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -120,6 +121,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [0344-reverse-string](https://github.com/Samia-khan02/DSA-practice/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Samia-khan02/DSA-practice/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Samia-khan02/DSA-practice/tree/master/0905-sort-array-by-parity) |
+| [1089-duplicate-zeros](https://github.com/Samia-khan02/DSA-practice/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samia-khan02/DSA-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Samia-khan02/DSA-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Enumeration
