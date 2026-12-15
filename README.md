@@ -71,6 +71,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [0387-first-unique-character-in-a-string](https://github.com/Samia-khan02/DSA-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Samia-khan02/DSA-practice/tree/master/1189-maximum-number-of-balloons) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Samia-khan02/DSA-practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Samia-khan02/DSA-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -124,6 +125,7 @@ Hello! I'm currently learning Data Structures and Algorithms in C++.
 | [1089-duplicate-zeros](https://github.com/Samia-khan02/DSA-practice/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Samia-khan02/DSA-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Samia-khan02/DSA-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Samia-khan02/DSA-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
