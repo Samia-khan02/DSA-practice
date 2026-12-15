@@ -9,7 +9,6 @@ public:
                 return i;
             }
             i++;
-            j--;
         }
         return -1;
     }
